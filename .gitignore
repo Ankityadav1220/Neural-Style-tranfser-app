@@ -1,0 +1,7 @@
+*.pth
+experiment/
+__pycache__/
+*.pyc
+uploads/
+results/
+venv/
